@@ -1,18 +1,4 @@
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-Material complementar
 Este repositório integra a submissão do artigo Um Panorama da Evolução das Pesquisas sobre Colaboração na Educação no SBSC (2021–2026). O material encontra-se anonimizado para avaliação.
 
 Base de estudos
