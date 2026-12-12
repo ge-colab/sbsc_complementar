@@ -2,8 +2,6 @@
 
 Material complementar anonimizado para avaliação. O corpus reúne **54 publicações** sobre colaboração na educação selecionadas em seis edições do Simpósio Brasileiro de Sistemas Colaborativos (SBSC).
 
-[Corpus completo (CSV)](corpus.csv) · [Dados das edições (CSV)](edicoes.csv) · [Referências (BibTeX)](sbsc.bib)
-
 ## Distribuição dos estudos
 
 Os códigos **TC** identificam os 25 estudos dos anais principais e **TE**, os 29 dos anais estendidos. A trilha corresponde à seção de publicação indicada pela SBC. Os totais abaixo representam a seleção do estudo.
